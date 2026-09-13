@@ -1,0 +1,54 @@
+html{font-family:Arial,Helvetica,serif;
+font-size:15px;
+background-color:#F3F3F3;
+color:#333
+}
+
+body{
+height:3000px;
+width:100%;
+margin:0;
+position:relative;
+}
+
+p{
+padding-left: 20px;
+}
+
+.container {height:3000px;
+position:relative;
+width:100%}
+
+.container #left,
+.container #right {
+display:inline-block;
+width:49.5%;
+height:100%;
+position:relative
+}
+
+.container #left div.text,
+.container #right div.text {
+position:absolute;
+}
+
+.container #left img,
+.container #right img {
+position:relative;
+padding: 10px 10px 10px 0px;
+}
+
+.container #left {
+float:left; 
+background:#F3F3F3;
+}
+
+.container #right {
+float:right;
+background:#000;
+color:#fff;
+}
+
+.container #right div.text {
+left:0!important
+}

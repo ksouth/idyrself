@@ -1,0 +1,125 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	font-family: "Gill Sans", Arial, Helvetica, serif;
+	font-size: 20px;
+	background-color: #ffffff;
+	color: #333;
+}
+
+body {
+	margin: 0;
+	position: relative;
+}
+
+#header {
+	position: relative;
+	background-color: yellow;
+	text-align: center;
+	height: 77px;
+	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.4);
+	z-index: 999;
+}
+#header h1 {
+	margin: 28px 28px 0;
+	font-size: 20px;
+	font-weight: normal;
+	display: inline-block;
+	float: left;
+	z-index: -2;
+}
+#header .center {
+	height: 42px;
+	margin: 17px 0 0 -100px;
+	display: inline-block;
+}
+#header .float-right {
+	float: right;
+	margin: 31px 28px;
+}
+
+.container {
+	position: relative;
+	width: 1080px;
+	margin: 0 auto;
+}
+.container h2 {
+	font-family: "Lydian-Bold-Italic-BT", "Gill Sans", Arial, Helvetica, sans-serif;
+}
+
+.container h1 {
+	font-family: "Lydian-Bold-Italic-BT", "Gill Sans", Arial, Helvetica, sans-serif;
+	font-size: 70pt;
+	color: yellow;
+	text-align: center;
+	position: static;
+	z-index: -1;
+}
+.container .column {
+	position: relative; 
+	float: left;
+}
+.container .column p {
+	margin: 48px 12px;
+}
+.container .column img {
+	display: block;
+	width: 100%;
+}
+.container .column .footnote-number {
+	text-decoration: none;
+	color: blue;
+	background-color: yellow;
+}
+.container .column .footnote-number:hover {
+	cursor: pointer;
+	margin-bottom: -140px;
+}
+.container .column .footnote {
+	position: absolute;
+	left: 0;
+	width: 100%;
+	background: white;
+	display: none;
+	z-index: 2;
+}
+.container #center.column .footnote {
+	width: 500px;
+	left: -200px;
+	padding: 5px;
+}
+.container .column .footnote:hover {
+	display: block;
+}
+.container .column .footnote-number:hover + .footnote {
+	display: block;
+}
+.container #left {
+	width: 47%;
+}
+.container #center {
+	width: 6%;
+	height: 8000px;
+	text-align: center;
+}
+.container #right {
+	width: 47%;
+}
+
+#push-up {
+	height: 30%;
+	display: block;
+}
+
+#conclusion {
+	clear: both;
+	padding: inherit;
+	padding-top: 500px;
+}
+
+.sync {
+	background-color: yellow;
+}
